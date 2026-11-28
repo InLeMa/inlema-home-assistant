@@ -28,7 +28,7 @@ LOGO_URL = "/inlema/logo.png"
 LOGO_PATH = (
     Path(__file__).parent
     / "brand"
-    / "logo.png"
+    / "icon.png"
 )
 
 PLATFORMS: list[Platform] = [
